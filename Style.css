@@ -1,0 +1,23 @@
+body{
+    background-color: navy;
+
+}
+* {
+    color: whitesmoke;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+#page_header{
+
+background-image: linear-gradient( to bottom ,Black,blue);
+ text-align: center;
+}
+#Star{
+    background-color: bisque;
+    height: 60px; 
+    animation: woow 2s infinite;
+}
+@keyframes woow{
+    from{background-color: brown;}
+    to{background-color: blue;}
+}
